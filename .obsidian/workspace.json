@@ -11,10 +11,17 @@
             "id": "94ca4f18fe4ae0d7",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "1-SOURCES/Text/ཐེག་པ་ཆེན་པོ་རྒྱུད་བླ་མའི་བསྟན་བཅོས།.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "ཐེག་པ་ཆེན་པོ་རྒྱུད་བླ་མའི་བསྟན་བཅོས།"
             }
           }
         ]
@@ -193,8 +200,16 @@
       "gemini-scribe:Gemini Scribe: Agent Mode": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "94ca4f18fe4ae0d7",
   "lastOpenFiles": [
+    "0-INBOX/TOC/toc-tree-senge-nga-ro   Revised.md",
+    "0-INBOX/TOC/རྒྱུད་བླ་མའི་འགྲེལ་པ་ཕྱིར་མི་ལྡོག་པ་སེངྒེའི་ང་རོ། TOC.md",
+    "0-INBOX/TOC/རྒྱུད་བླ་མའི་འགྲེལ་པ་ངེས་དོན་གསལ་བར་བྱེད་པའི་འོད་ཟེར། TOC.md",
+    "0-INBOX/TOC/ཐེག་པ་ཆེན་པོ་རྒྱུད་བླ་མའི་བསྟན་བཅོས་རྣམ་པར་བཤད་པ། TOC.md",
+    "1-SOURCES/Text/ཐེག་པ་ཆེན་པོ་རྒྱུད་བླ་མའི་བསྟན་བཅོས།.md",
+    "0-INBOX/TOC/རྒྱུད་བླ་མའི་འགྲེལ་པ་ངེས་དོན་གསལ་བར་བྱེད་པའི་འོད་ཟེར། TOC Tree.md",
+    "0-INBOX/TOC/རྒྱུད་བླ་མའི་ཊིཀྐ། TOC Tree.md",
+    "0-INBOX/TOC",
     "gemini-scribe/Test",
     "1-SOURCES/Book/Book Extra/རྒྱུད་བླ་མའི་ཊིཀྐ།/རྒྱུད་བླ་མའི་ཊིཀྐ། TOC Tree.md",
     "1-SOURCES/Book/Book Extra/རྒྱུད་བླ་མའི་ཊིཀྐ།/ཐེག་པ་ཆེན་པོ་རྒྱུད་བླ་མའི་བསྟན་བཅོས་རྣམ་པར་བཤད་པ།-transcluded.md",
@@ -217,19 +232,11 @@
     "0-INBOX/Book 1/Book Extra/རྒྱུད་བླ་མའི་འགྲེལ་པ་ངེས་དོན་གསལ་བར་བྱེད་པའི་འོད་ཟེར། TOC Tree.md",
     "0-INBOX/Book 1/Book Extra/review-notes.md",
     "0-INBOX/Book 1/Book Extra",
-    "0-INBOX/Book 1",
     "0-INBOX/Book/Book Extra/review-notes.md",
     "0-INBOX/Text transclusion/text/རྒྱུད་བླ་མའི་འགྲེལ་པ་ཕྱིར་མི་ལྡོག་པ་སེངྒེའི་ང་རོ།-transcluded.md",
-    "1-SOURCES/Text/ཐེག་པ་ཆེན་པོ་རྒྱུད་བླ་མ།-block-ids.md",
     "1-SOURCES/Text/ཐེག་པ་ཆེན་པོ་རྒྱུད་བླ་མ།.md",
     "2026-11-28.md",
     "0-INBOX/TOC-senge-nga-ro/TOC-senge-nga-ro/enumerations/chunk_017.md",
-    "4-SYSTEM/Skills/SKILLS-CATALOG.md",
-    "ཐེག་པ་ཆེན་པོ་རྒྱུད་བླ་མའི་འགྲེལ་པ་ངེས་དོན་གསལ་བའི་འོད་ཟེར།.md",
-    "0-INBOX/Book/Book Extra/རྒྱུད་བླ་མའི་ཊིཀྐ།/ཐེག་པ་ཆེན་པོ་རྒྱུད་བླ་མའི་བསྟན་བཅོས་རྣམ་པར་བཤད་པ།-transcluded.md",
-    "0-INBOX/Book/Book Extra/རྒྱུད་བླ་མའི་ཊིཀྐ།/རྒྱུད་བླ་མའི་ཊིཀྐ། TOC Tree.md",
-    "1-SOURCES/Commentaries/ཐེག་པ་ཆེན་པོ་རྒྱུད་བླ་མའི་བསྟན་བཅོས་རྣམ་པར་བཤད་པ།.md",
-    "0-INBOX/temp/TOC-rgyud-bla-tika/tree-before-repair.md",
-    "0-INBOX/temp/TOC-rgyud-bla-tika/enumerations/sedAQqmbR"
+    "4-SYSTEM/Skills/SKILLS-CATALOG.md"
   ]
 }
